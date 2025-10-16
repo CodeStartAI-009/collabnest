@@ -1,0 +1,30 @@
+.connection-list {
+    background-color: #ffffff;
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  }
+  
+  .connection-list h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+  }
+  
+  .connection-list ul li {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #e5e7eb;
+  }
+  
+  .connection-list ul li:last-child {
+    border-bottom: none;
+  }
+  
+  .connection-list button {
+    font-size: 0.875rem;
+    color: #3b82f6;
+    background: none;
+  }
+  

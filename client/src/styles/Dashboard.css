@@ -1,0 +1,88 @@
+ /* Dashboard main container */
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #f3f4f6; /* Tailwind gray-100 */
+}
+
+/* Main content area (excluding navbar and sidebar) */
+.dashboard-main {
+  display: flex;
+  flex: 1;
+  padding: 1.5rem; /* Tailwind p-6 */
+  gap: 1.5rem; /* Tailwind space-y-6 equivalent for flex children */
+}
+
+/* Grid for profile & connections */
+.dashboard-profile-connections {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+/* Projects grid */
+.dashboard-projects {
+  margin-bottom: 2rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+/* Blog grid */
+.dashboard-blogs {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+/* Section headings */
+.dashboard h1 {
+  font-size: 1.875rem; /* Tailwind text-2xl */
+  font-weight: 700;
+  color: #111827; /* Tailwind gray-900 */
+  margin-bottom: 0.25rem;
+}
+
+.dashboard h2 {
+  font-size: 1.25rem; /* Tailwind text-xl */
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 0.75rem;
+}
+
+.dashboard p {
+  font-size: 0.875rem; /* Tailwind text-sm */
+  color: #6b7280; /* Tailwind gray-500 */
+}
+.view-blogs-btn {
+  padding: 10px 20px;
+  background: #007bff;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.view-blogs-btn:hover {
+  background: #0056b3;
+}
+
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .dashboard-profile-connections {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-main {
+    flex-direction: column;
+  }
+
+  .dashboard-projects,
+  .dashboard-blogs {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,192 @@
+/* General Reset */
+* {
+    box-sizing: border-box;
+  }
+  
+  /* ------------- BUTTON ------------- */
+  .button-base {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+  }
+  
+  .button-default {
+    background: #2563eb;
+    color: white;
+  }
+  .button-default:hover {
+    background: #1d4ed8;
+  }
+  
+  .button-destructive {
+    background: #dc2626;
+    color: white;
+  }
+  .button-destructive:hover {
+    background: #b91c1c;
+  }
+  
+  .button-outline {
+    border: 1px solid #ccc;
+    background: white;
+    color: #111;
+  }
+  .button-outline:hover {
+    background: #f3f4f6;
+  }
+  
+  .button-secondary {
+    background: #f3f4f6;
+    color: #111;
+  }
+  
+  .button-ghost {
+    background: transparent;
+    color: #111;
+  }
+  .button-ghost:hover {
+    background: #f9fafb;
+  }
+  
+  .button-link {
+    background: none;
+    color: #2563eb;
+    text-decoration: underline;
+  }
+  
+  /* Button Sizes */
+  .button-sm {
+    padding: 0.25rem 0.75rem;
+    height: 32px;
+  }
+  
+  .button-md {
+    padding: 0.5rem 1rem;
+    height: 36px;
+  }
+  
+  .button-lg {
+    padding: 0.75rem 1.25rem;
+    height: 44px;
+  }
+  
+  .button-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+  }
+  
+  /* ------------- LABEL ------------- */
+  .label-base {
+    font-size: 14px;
+    font-weight: 500;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+  }
+  
+  /* ------------- INPUT ------------- */
+  .input-base {
+    width: 100%;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s ease;
+  }
+  .input-base:focus {
+    border-color: #2563eb;
+  }
+  
+  /* ------------- TEXTAREA ------------- */
+  .textarea-base {
+    width: 100%;
+    min-height: 80px;
+    padding: 0.5rem 0.75rem;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 14px;
+    resize: none;
+    outline: none;
+  }
+  .textarea-base:focus {
+    border-color: #2563eb;
+  }
+  
+  /* ------------- BADGE ------------- */
+  .badge-base {
+    display: inline-flex;
+    align-items: center;
+    border-radius: 4px;
+    padding: 0.125rem 0.5rem;
+    font-size: 12px;
+    font-weight: 500;
+    border: 1px solid transparent;
+  }
+  
+  .badge-default {
+    background: #2563eb;
+    color: white;
+  }
+  
+  .badge-secondary {
+    background: #e5e7eb;
+    color: #111;
+  }
+  
+  .badge-destructive {
+    background: #dc2626;
+    color: white;
+  }
+  
+  .badge-outline {
+    border-color: #d1d5db;
+    color: #111;
+  }
+  
+  /* ------------- CARD ------------- */
+  .card-base {
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    background: white;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .card-header {
+    padding: 1rem 1.5rem;
+    border-bottom: 1px solid #e5e7eb;
+  }
+  
+  .card-title {
+    font-size: 16px;
+    font-weight: 600;
+  }
+  
+  .card-description {
+    color: #6b7280;
+    font-size: 14px;
+  }
+  
+  .card-action {
+    align-self: flex-end;
+  }
+  
+  .card-content {
+    padding: 1rem 1.5rem;
+  }
+  
+  .card-footer {
+    padding: 1rem 1.5rem;
+    border-top: 1px solid #e5e7eb;
+  }
+  
